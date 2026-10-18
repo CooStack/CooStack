@@ -7,7 +7,6 @@
 - [Bilibili](https://space.bilibili.com/291397844)
 - [抖音](https://www.douyin.com/user/MS4wLjABAAAAknZbWFNqJB49vgWHpR_mDqy_5VQILbh_4_nvdANPeVU)
 - [youtube](https://www.youtube.com/@空栈不是空伐)
-- [我粉粉嫩嫩香香软软可可爱爱的女朋友: air1th](https://github.com/air1th) 
 ## 粉丝群 1108818905
 
 
