@@ -1,6 +1,6 @@
 # About me
 - 🤔 好像没什么可以说的， 欢迎关注我的账号！
-- 🌱 目前正在学习Spring boot + vue, Opengl API
+- 🌱 目前正在学习VIBE CODING
 - 🔭 非常喜欢自建轮子的说qwq
 # 社交媒体
 - [爱发电](https://afdian.tv/a/CooStack)
