@@ -3,7 +3,7 @@
 - 🌱 目前正在学习VIBE CODING
 - 🔭 非常喜欢自建轮子的说qwq
 # 社交媒体
-- [爱发电](https://afdian.tv/a/CooStack)
+- [爱发电](https://afdian.com/a/CooStack)
 - [Bilibili](https://space.bilibili.com/291397844)
 - [抖音](https://www.douyin.com/user/MS4wLjABAAAAknZbWFNqJB49vgWHpR_mDqy_5VQILbh_4_nvdANPeVU)
 - [youtube](https://www.youtube.com/@空栈不是空伐)
